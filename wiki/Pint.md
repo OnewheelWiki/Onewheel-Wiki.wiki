@@ -1,6 +1,6 @@
 # Onewheel Pint
 
-![Pint](media/pint-200.jpg)
+![Pint](https://github.com/OnewheelWiki/Onewheel-Wiki/blob/master/wiki/media/pint-200.jpg)
 
 [Official Page](https://onewheel.com/products/pint)
 
