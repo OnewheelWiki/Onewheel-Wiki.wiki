@@ -3,7 +3,7 @@
 
 Self balancing personal electric board from [Future Motion Inc.](https://onewheel.com/)
 
-* Original [Unofficial Onewheel Wiki](https://onewheel.wiki/Main_Page) got suspended 2020-05-17
+* Original [Unofficial Onewheel Wiki](https://onewheel.wiki/Main_Page) seems unmaintained.
 * Models
   * Onewheel
   * Onewheel +
