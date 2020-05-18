@@ -24,7 +24,7 @@ The stock tire is not highly regarded, but the quoted range is understated, with
 ## Hardware
 
 * Motor: 750W hub motor
-* Battery: 147WH
+* Battery: 147WH NMC (~2.4AH @ 60v)
 * Charger: 63v
   * Standard: [1.3A](https://www.reddit.com/r/onewheel/comments/cks79d/pint_chargerultracharger_amperage/)
   * [Ultracharger](https://onewheel.com/products/pint-ultracharger): 50 minutes 
