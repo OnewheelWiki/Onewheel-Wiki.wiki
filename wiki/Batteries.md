@@ -18,10 +18,14 @@ If the board is out of warranty or taking advantage of the Future Motion warrant
 
 Below follows a list of known vendors. Please note that the people/companies listed do not specialize in Onewheel battery production professionally and may stop doing so altogether in the capacity they  are currently doing so in, have too much going on at any given time etc. so always check with them first and do not expect their availability to be automatic.
 
-### Germany/Austria/Poland
+### Germany/Austria
 
 - https://www.facebook.com/mithcio
 - https://www.facebook.com/christoph.kockott.73
+
+### Poland
+
+- https://www.facebook.com/TheOnewheelRider/
 
 ### Czech Republic
 
