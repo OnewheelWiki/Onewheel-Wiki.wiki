@@ -9,3 +9,20 @@ VnR and CnR kits usually come without battery.
     * [Greenworks](https://www.greenworkstools.com/60v-battery-377)
     * [Powerworks](https://www.amazon.com/dp/B07BNZ8V9K)
     * [Jialitt](https://www.amazon.com/dp/B07Y3G45WP)
+
+## Replacement
+
+Future Motion warranty is a good option to get a battery replaced if it degrades over time and the board is still in warranty.
+
+If the board is out of warranty or taking advantage of the Future Motion warranty is too expensive (e.g. due to living outside of the US and the shipping costs of the board for the battery replacement being too high), making a new battery or having someone made it for you is another good option.
+
+Below follows a list of known vendors. Please note that the people/companies listed do not specialize in Onewheel battery production professionally and may stop doing so altogether in the capacity they  are currently doing so in, have too much going on at any given time etc. so always check with them first and do not expect their availability to be automatic.
+
+### Germany/Austria/Poland
+
+- https://www.facebook.com/mithcio
+- https://www.facebook.com/christoph.kockott.73
+
+### Czech Republic
+
+- https://revien.cz: they make custom batteries and have been commissioned to make a Onewheel battery before
