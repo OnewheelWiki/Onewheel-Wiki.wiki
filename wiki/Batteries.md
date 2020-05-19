@@ -20,7 +20,6 @@ Below follows a list of known vendors. Please note that the people/companies lis
 
 ### Germany/Austria
 
-- https://www.facebook.com/mithcio
 - https://www.facebook.com/christoph.kockott.73
 
 ### Poland
