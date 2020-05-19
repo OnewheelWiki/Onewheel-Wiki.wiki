@@ -6,4 +6,5 @@
 * How to safely connect/disconnect battery
   * Sonnywheels says you can blow the board
   * [R3D](https://www.youtube.com/watch?v=sLt3fyMpgCA) says something about hardware IDs  at around 10 minutes.
-* Torque Settings
+* Tools
+* Torque Settings?
