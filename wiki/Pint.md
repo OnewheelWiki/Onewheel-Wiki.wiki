@@ -44,10 +44,10 @@ The stock tire is not highly regarded, but the quoted range is understated, with
 ## Mods
 * Extending Range
     * [Sonnywheels VnR2](https://sonnywheels.com/products/pint-greenworks-extender-rnr-compete-kit-backpack?_pos=1&_sid=f4eb96a1c&_ss=r)
-      * Tap between BMS and Controller
+      * Tap between BMS and Controller with custom spikes
       * Note: "Minor disruption" on some firmware.
     * [R3D X2R](https://youtu.be/sLt3fyMpgCA)
-      * Tap on BMS battery socket
+      * Tap on BMS battery socket (soldered)
     * [Sonnywheels RNR (discontinued)](https://www.youtube.com/watch?v=GHcX-xRjTmM)
       * Tap on battery leads
 
