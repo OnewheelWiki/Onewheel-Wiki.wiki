@@ -43,10 +43,13 @@ The stock tire is not highly regarded, but the quoted range is understated, with
 
 ## Mods
 * Extending Range
-  * Conversion Kit
-    * [Sonnywheels RNR](https://www.youtube.com/watch?v=GHcX-xRjTmM)
     * [Sonnywheels VnR2](https://sonnywheels.com/products/pint-greenworks-extender-rnr-compete-kit-backpack?_pos=1&_sid=f4eb96a1c&_ss=r)
-  * Note: "Minor disruption" on some firmware.
+      * Tap between BMS and Controller
+      * Note: "Minor disruption" on some firmware.
+    * [R3D X2R](https://youtu.be/sLt3fyMpgCA)
+      * Tap on BMS battery socket
+    * [Sonnywheels RNR (discontinued)](https://www.youtube.com/watch?v=GHcX-xRjTmM)
+      * Tap on battery leads
 
 ## Misc Info
 * Tire [Slime](https://www.slime.com/) refill amount: [4.1oz](https://www.reddit.com/r/onewheelpint/comments/ggj5mf/bestcheapest_place_to_buy_replacement_tires/fqx2n31?utm_source=share&utm_medium=web2x)
