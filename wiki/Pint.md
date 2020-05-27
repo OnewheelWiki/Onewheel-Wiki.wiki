@@ -58,7 +58,9 @@ The stock tire is not highly regarded, but the quoted range is understated, with
 
 
 ## Tools
-* [Torx T30](https://www.amazon.com/dp/B073HTDXCD/ref=cm_sw_r_tw_dp_U_x_b3-6Db86XFSHX)
+* [Torx T20](https://www.amazon.com/dp/B073HTDXCD)
+  * Most screws
+* [Good Quality Torx T30](https://www.amazon.com/dp/B073HTDXCD/ref=cm_sw_r_tw_dp_U_x_b3-6Db86XFSHX)
   * Axle bolts
 
 ## Spares
