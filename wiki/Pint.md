@@ -21,9 +21,14 @@
 
 The stock tire is not highly regarded, but the quoted range is understated, with people getting far more range than expected.  The wet-weather hardening is a big improvment on the XR.
 
-## Hardware
+## Hardware Specs
 
-* Motor: 750W hub motor
+* Motor: 
+  * 750W sensored three-phase BLDC motor
+    * 27 slot stator
+    * 30 pole rotor
+
+
 * Battery: 147WH NMC (~2.4AH @ 60v)
 * Charger: 63v
   * Standard: [1.3A](https://www.reddit.com/r/onewheel/comments/cks79d/pint_chargerultracharger_amperage/)
