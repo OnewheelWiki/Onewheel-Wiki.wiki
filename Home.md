@@ -7,6 +7,6 @@ Self balancing personal electric board from [Future Motion Inc.](https://onewhee
 * Models
   * Onewheel
   * Onewheel +
-  * XR
+  * [XR](wiki/XR)
   * [Pint](wiki/Pint)
 * [Accessories](wiki/Accessories)
