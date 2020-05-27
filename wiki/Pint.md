@@ -64,6 +64,8 @@ The stock tire is not highly regarded, but the quoted range is understated, with
   * Axle bolts
 * Small Philips Screwdriver (PH1)
   * Hub cable shrouds
+* Torx Plus 5-Point Tamper-Proof
+  * Controller and battery case
 
 ## Spares
 * Tire [Slime](https://www.slime.com/) refill amount: [4.1oz](https://www.reddit.com/r/onewheelpint/comments/ggj5mf/bestcheapest_place_to_buy_replacement_tires/fqx2n31?utm_source=share&utm_medium=web2x)
