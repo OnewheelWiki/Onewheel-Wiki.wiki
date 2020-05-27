@@ -64,7 +64,7 @@ The stock tire is not highly regarded, but the quoted range is understated, with
   * Axle bolts
 * Small Philips Screwdriver (PH1)
   * Hub cable shrouds
-* Torx Plus 5-Point Tamper-Proof
+* Torx Plus TS20 5-Point Tamper-Proof
   * Controller and battery case
 
 ## Spares
