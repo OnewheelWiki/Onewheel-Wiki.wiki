@@ -73,8 +73,14 @@ The stock tire is not highly regarded, but the quoted range is understated, with
     * Fender, controller, some footpad screws
 * Tire [Slime](https://www.slime.com/) refill amount: [4.1oz](https://www.reddit.com/r/onewheelpint/comments/ggj5mf/bestcheapest_place_to_buy_replacement_tires/fqx2n31?utm_source=share&utm_medium=web2x)
 * Charger connector: GX12-2
-* Battery 18S1P 
-  * Cells: Murata US18650VTC5D
+* Battery Cells: Murata [US18650VTC5D](https://www.murata.com/-/media/webrenewal/products/batteries/cylindrical/pdf-sds/us18650vtc5d-sds.ashx?la=en-us)
+  * 15S1P NMC
+  * Nominal Capacity : 2800 mAh ( 10.08 Wh)
+  * Rated Capacity : 2700 mAh ( 9.72 Wh)
+  * Average Operating Voltage : 3.60 V
+
+
+
 
 
 
