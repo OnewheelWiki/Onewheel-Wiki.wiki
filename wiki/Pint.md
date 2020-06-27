@@ -72,7 +72,9 @@ The stock tire is not highly regarded, but the quoted range is understated, with
   * [SCREW, TORX, FLAT-HEAD, M4x0.7, 10MM LENGTH, STAINLESS STEEL, BLACK OXIDE, PATCHED](https://www.reddit.com/r/onewheelpint/comments/hg1m4k/any_ideas_where_i_can_get_replacement_screws_for/fw2mulc?utm_source=share&utm_medium=web2x)
     * Fender, controller, some footpad screws
 * Tire [Slime](https://www.slime.com/) refill amount: [4.1oz](https://www.reddit.com/r/onewheelpint/comments/ggj5mf/bestcheapest_place_to_buy_replacement_tires/fqx2n31?utm_source=share&utm_medium=web2x)
-*  Charger connector: GX12-2
+* Charger connector: GX12-2
+* Battery 18S1P 
+  * Cells: Murata US18650VTC5D
 
 
 
