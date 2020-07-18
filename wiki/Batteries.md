@@ -1,8 +1,7 @@
 # Batteries
 
-## Internal
+## Internal Replacement and Upgrade
  * [Chibatterysystems](https://chibatterysystems.com/services)
-   * Replacement higher capacity batteries
 
 ## External
 
