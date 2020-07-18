@@ -1,9 +1,21 @@
-# Batteries
+# Internal Battery
 
-## Internal Replacement and Upgrade
- * [Chibatterysystems](https://chibatterysystems.com/services)
+## USA
 
-## External
+* [Chibatterysystems](https://chibatterysystems.com/services)
+* [Future Motion](https://onewheel.com/pages/support)
+  * Good if still in warranty
+
+## Europe
+
+* Poland
+  * [The Onewheel Riders Workshop](https://onewheelrider.eu/)
+* Czech Republic 
+  * https://revien.cz
+    * General custom battery vendor and have been commissioned to make a Onewheel battery before
+
+
+# External Battery
 
 VnR and CnR kits usually come without battery.
 
@@ -13,7 +25,7 @@ VnR and CnR kits usually come without battery.
     * [Powerworks](https://www.amazon.com/dp/B07BNZ8V9K)
     * [Jialitt](https://www.amazon.com/dp/B07Y3G45WP)
 
-## Replacement/Aftermarket
+# Replacement/Aftermarket
 
 Future Motion warranty is a good option to get a battery replaced if it degrades over time and the board is still in warranty.
 
