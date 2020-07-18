@@ -1,5 +1,9 @@
 # Batteries
 
+## Internal
+ * [Chibatterysystems](https://chibatterysystems.com/services)
+   * Replacement higher capacity batteries
+
 ## External
 
 VnR and CnR kits usually come without battery.
